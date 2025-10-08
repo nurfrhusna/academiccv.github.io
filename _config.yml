@@ -356,5 +356,3 @@ compress_html:
   clippings: all
   ignore:
     envs: development
-
-"updated personal info in config.yml"
